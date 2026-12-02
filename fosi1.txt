@@ -1,0 +1,99 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="273598" tvg-name="Tñt $p⚽rts hd" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",Tñt $p⚽rts hd
+http://meganicxgv.lat:8080/live/Pepe/1234/273598.ts
+#EXTINF:-1 tvg-id="273599" tvg-name="TÑT $P⚽RTS SD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",TÑT $P⚽RTS SD
+http://meganicxgv.lat:8080/live/Pepe/1234/273599.ts
+#EXTINF:-1 tvg-id="273600" tvg-name="TYC SP⚽RTS HD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",TYC SP⚽RTS HD
+http://meganicxgv.lat:8080/live/Pepe/1234/273600.ts
+#EXTINF:-1 tvg-id="273601" tvg-name="TYC SP⚽RTS SD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",TYC SP⚽RTS SD
+http://meganicxgv.lat:8080/live/Pepe/1234/273601.ts
+#EXTINF:-1 tvg-id="273602" tvg-name="E$PN PREMIUM HD." group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",E$PN PREMIUM HD.
+http://meganicxgv.lat:8080/live/Pepe/1234/273602.ts
+#EXTINF:-1 tvg-id="273604" tvg-name="ESPN" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",ESPN
+http://meganicxgv.lat:8080/live/Pepe/1234/273604.ts
+#EXTINF:-1 tvg-id="273605" tvg-name="ESPN" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",ESPN
+http://meganicxgv.lat:8080/live/Pepe/1234/273605.ts
+#EXTINF:-1 tvg-id="273606" tvg-name="ESPN 2" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",ESPN 2
+http://meganicxgv.lat:8080/live/Pepe/1234/273606.ts
+#EXTINF:-1 tvg-id="273608" tvg-name="E$PN 3 HD." group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",E$PN 3 HD.
+http://meganicxgv.lat:8080/live/Pepe/1234/273608.ts
+#EXTINF:-1 tvg-id="273609" tvg-name="ESPN 3" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",ESPN 3
+http://meganicxgv.lat:8080/live/Pepe/1234/273609.ts
+#EXTINF:-1 tvg-id="273612" tvg-name="F⚽X $P0RTS 1 HD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",F⚽X $P0RTS 1 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/273612.ts
+#EXTINF:-1 tvg-id="273613" tvg-name="F⚽X $P0RTS 1 SD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",F⚽X $P0RTS 1 SD
+http://meganicxgv.lat:8080/live/Pepe/1234/273613.ts
+#EXTINF:-1 tvg-id="273614" tvg-name="F⚽X $PORTS 2 HD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",F⚽X $PORTS 2 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/273614.ts
+#EXTINF:-1 tvg-id="273616" tvg-name="F⚽X  $P0RTS 3 HD" group-title="⚽ DEPORTES ARGENTINA 🇦🇷" tvg-logo="http://127.0.0.1/",F⚽X  $P0RTS 3 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/273616.ts
+#EXTINF:-1 tvg-id="272036" tvg-name="ARG : CANAL 26 op1" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272036-arg-canal-26-op1-mulnhc8p.png",ARG : CANAL 26 op1
+http://meganicxgv.lat:8080/live/Pepe/1234/272036.ts
+#EXTINF:-1 tvg-id="272037" tvg-name="ARG : CANAL 26 op2" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272037-arg-canal-26-op2-mulnhby1.png",ARG : CANAL 26 op2
+http://meganicxgv.lat:8080/live/Pepe/1234/272037.ts
+#EXTINF:-1 tvg-id="272038" tvg-name="ARG| AMERICA TV HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272038-arg-america-tv-hd-mulnhf8i.png",ARG| AMERICA TV HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272038.ts
+#EXTINF:-1 tvg-id="272039" tvg-name="ARG| AMERICA FHD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272039-arg-america-fhd-mulnhex4.png",ARG| AMERICA FHD
+http://meganicxgv.lat:8080/live/Pepe/1234/272039.ts
+#EXTINF:-1 tvg-id="272040" tvg-name="ARG | EL NUEVE op1" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272040-arg-el-nueve-op1-mulnhhyp.png",ARG | EL NUEVE op1
+http://meganicxgv.lat:8080/live/Pepe/1234/272040.ts
+#EXTINF:-1 tvg-id="272041" tvg-name="ARG | EL NUEVE op2" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272041-arg-el-nueve-op2-mulnhhoh.png",ARG | EL NUEVE op2
+http://meganicxgv.lat:8080/live/Pepe/1234/272041.ts
+#EXTINF:-1 tvg-id="272042" tvg-name="ARG| EL TELEFE HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272042-arg-el-telefe-hd-mulnhj10.png",ARG| EL TELEFE HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272042.ts
+#EXTINF:-1 tvg-id="272043" tvg-name="ARG| TELEFE SD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272043-arg-telefe-sd-mulnhl36.png",ARG| TELEFE SD
+http://meganicxgv.lat:8080/live/Pepe/1234/272043.ts
+#EXTINF:-1 tvg-id="272044" tvg-name="AR: EL TRECE" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272044-ar-el-trece-mulnhbjp.png",AR: EL TRECE
+http://meganicxgv.lat:8080/live/Pepe/1234/272044.ts
+#EXTINF:-1 tvg-id="272045" tvg-name="ARG| TRECE  FHD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272045-arg-trece-fhd-mulnhlnl.png",ARG| TRECE  FHD
+http://meganicxgv.lat:8080/live/Pepe/1234/272045.ts
+#EXTINF:-1 tvg-id="272047" tvg-name="ARG| 24/7 NOTICIAS HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272047-arg-24-7-noticias-hd-mulnheax.png",ARG| 24/7 NOTICIAS HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272047.ts
+#EXTINF:-1 tvg-id="272048" tvg-name="ARG| LA NACION HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272048-arg-la-nacion-hd-mulnhkix.png",ARG| LA NACION HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272048.ts
+#EXTINF:-1 tvg-id="272049" tvg-name="ARG| VOLVER HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272049-arg-volver-hd-mulnhm9q.png",ARG| VOLVER HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272049.ts
+#EXTINF:-1 tvg-id="272050" tvg-name="ARG| CANAL 10 HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272050-arg-canal-10-hd-mulnhftn.png",ARG| CANAL 10 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272050.ts
+#EXTINF:-1 tvg-id="272051" tvg-name="ARG| CINEAR  HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272051-arg-cinear-hd-mulnhgri.png",ARG| CINEAR  HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272051.ts
+#EXTINF:-1 tvg-id="272053" tvg-name="ARG| TN NOTICIAS HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272053-arg-tn-noticias-hd-mulnhld9.png",ARG| TN NOTICIAS HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272053.ts
+#EXTINF:-1 tvg-id="272054" tvg-name="ARG| CRONICA HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272054-arg-cronica-hd-mulnhhbo.png",ARG| CRONICA HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272054.ts
+#EXTINF:-1 tvg-id="272055" tvg-name="ARG| A24 HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272055-arg-a24-hd-mulnhelp.png",ARG| A24 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272055.ts
+#EXTINF:-1 tvg-id="272056" tvg-name="ARG| CN23 HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272056-arg-cn23-hd-mulnhh1k.png",ARG| CN23 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272056.ts
+#EXTINF:-1 tvg-id="272057" tvg-name="ARG| ENCUENTRO HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272057-arg-encuentro-hd-mulnhjkw.png",ARG| ENCUENTRO HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272057.ts
+#EXTINF:-1 tvg-id="272058" tvg-name="ARG : CANAL 26 op3" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272058-arg-canal-26-op3-mulnhgh6.png",ARG : CANAL 26 op3
+http://meganicxgv.lat:8080/live/Pepe/1234/272058.ts
+#EXTINF:-1 tvg-id="272059" tvg-name="ARG| TV PUBLICA  HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272059-arg-tv-publica-hd-mulnhlxw.png",ARG| TV PUBLICA  HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272059.ts
+#EXTINF:-1 tvg-id="272060" tvg-name="ARG| GARAGE  HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272060-arg-garage-hd-mulnhk6p.png",ARG| GARAGE  HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272060.ts
+#EXTINF:-1 tvg-id="272061" tvg-name="ARG| LA PAMPA TV HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272061-arg-la-pampa-tv-hd-mulnhksy.png",ARG| LA PAMPA TV HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272061.ts
+#EXTINF:-1 tvg-id="272062" tvg-name="ARG| 13 MAX HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272062-arg-13-max-hd-mulnhe0i.png",ARG| 13 MAX HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272062.ts
+#EXTINF:-1 tvg-id="272067" tvg-name="ARG| ESTRELLA TV HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272067-arg-estrella-tv-hd-mulnhjw6.png",ARG| ESTRELLA TV HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272067.ts
+#EXTINF:-1 tvg-id="272068" tvg-name="ARG| CANAL 22 HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272068-arg-canal-22-hd-mulnhg6n.png",ARG| CANAL 22 HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272068.ts
+#EXTINF:-1 tvg-id="272070" tvg-name="ARG | TNT SPORTS  FHD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272070-arg-tnt-sports-fhd-mulnhctz.png",ARG | TNT SPORTS  FHD
+http://meganicxgv.lat:8080/live/Pepe/1234/272070.ts
+#EXTINF:-1 tvg-id="272071" tvg-name="ARG I T&C SPORTS op1" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272071-arg-i-tandc-sports-op1-mulnhdpm.png",ARG I T&C SPORTS op1
+http://meganicxgv.lat:8080/live/Pepe/1234/272071.ts
+#EXTINF:-1 tvg-id="272072" tvg-name="ARG I T&C SPORTS INTERNA." group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272072-arg-i-tandc-sports-interna-mulnhdf1.png",ARG I T&C SPORTS INTERNA.
+http://meganicxgv.lat:8080/live/Pepe/1234/272072.ts
+#EXTINF:-1 tvg-id="272073" tvg-name="ARG I T&C SPORTS op2" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272073-arg-i-tandc-sports-op2-mulnhd4h.png",ARG I T&C SPORTS op2
+http://meganicxgv.lat:8080/live/Pepe/1234/272073.ts
+#EXTINF:-1 tvg-id="272074" tvg-name="ARG : DEPORTV  HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272074-arg-deportv-hd-mulnhcjg.png",ARG : DEPORTV  HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272074.ts
+#EXTINF:-1 tvg-id="272075" tvg-name="CANAL 4" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272075-canal-4-mulnhmke.png",CANAL 4
+http://meganicxgv.lat:8080/live/Pepe/1234/272075.ts
+#EXTINF:-1 tvg-id="272076" tvg-name="Jujuy tv" group-title="🇦🇷 | ARGENTINA" tvg-logo="http://127.0.0.1/",Jujuy tv
+http://meganicxgv.lat:8080/live/Pepe/1234/272076.ts
+#EXTINF:-1 tvg-id="272077" tvg-name="ARG| C5N HD" group-title="🇦🇷 | ARGENTINA" tvg-logo="https://generador.nubservices.com/logos/panel/272077-arg-c5n-hd-mulnhfip.png",ARG| C5N HD
+http://meganicxgv.lat:8080/live/Pepe/1234/272077.ts
